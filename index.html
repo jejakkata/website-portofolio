@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mamduh Rihadatul Aisy</title>
+<meta name="description" content="Portofolio Mamduh Rihadatul Aisy — Social Media Manager, Digital Content Creator & Graphic Designer di Kota Cirebon.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: neo-brutalism yang riang dan berani, mengikuti situs contoh
+IDEA: papan nama yang digantung, label tempel, kartu kotak bergaris tebal
+PICTURE: nama dalam papan putih miring dengan balok warna di belakang
+COLOUR and TYPE: kuning #ffd600, pink #ff006e, biru #3a86ff, hijau #00ff66, ungu #8338ec, hitam; Inter 900
+LAYOUT: seksi berwarna penuh bergantian, judul label miring, carousel, marquee, grid sertifikat, statistik, footer hitam
+*/
+:root{--y:#ffd600;--p:#ff006e;--b:#3a86ff;--g:#00ff66;--u:#8338ec;--k:#000;--w:#fff;--bg:#f5f5f5;--sh:4px 4px 0 #000;--sh2:8px 8px 0 #000}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:#000;font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,p{margin:0}
+svg{display:block}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+.sec{padding:clamp(64px,8vw,104px) 0;position:relative}
+.box{border:3px solid #000;box-shadow:var(--sh)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border:3px solid #000;box-shadow:var(--sh);font:800 15px Inter,sans-serif;text-transform:uppercase;cursor:pointer;color:#000;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 #000}
+.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 #000}
+.ico{width:52px;height:52px;padding:0}
+.ico svg{width:22px;height:22px}
+:focus-visible{outline:3px solid var(--u);outline-offset:3px}
+/* section title label */
+.ttl{display:flex;justify-content:center;margin-bottom:48px}
+.ttl h2{display:inline-block;font-size:clamp(28px,4.4vw,44px);font-weight:900;text-transform:uppercase;letter-spacing:-.02em;line-height:1.1;padding:10px 26px;border:4px solid #000;box-shadow:var(--sh2);transform:rotate(-2deg);text-align:center}
+.ttl.l{justify-content:flex-start}
+/* nav */
+nav{position:sticky;top:0;z-index:30;background:#fff;border-bottom:4px solid #000}
+nav .wrap{display:flex;align-items:center;gap:12px;min-height:72px}
+.logo{font-weight:900;font-size:20px;line-height:1;text-transform:uppercase;margin-right:auto}
+.logo span{display:inline-block;background:var(--y);border:2px solid #000;padding:2px 6px;margin-top:3px}
+.menu{display:flex;gap:2px}
+.menu a{font-weight:700;font-size:15px;padding:10px 12px;border:2px solid transparent}
+.menu a:hover{border-color:#000;background:var(--y);box-shadow:3px 3px 0 #000}
+.lang{background:var(--u);color:#fff;min-height:44px;padding:0 16px}
+.burger{display:none;background:#fff;width:44px;height:44px;padding:0}
+@media(max-width:900px){
+ .burger{display:inline-flex}
+ .menu{position:absolute;left:0;right:0;top:100%;flex-direction:column;background:#fff;border-bottom:4px solid #000;padding:8px max(4vw,16px) 16px;display:none}
+ .menu.open{display:flex}
+ .menu a{padding:12px}
+}
+/* hero */
+.hero{background:var(--y);background-image:radial-gradient(rgba(0,0,0,.13) 1.2px,transparent 1.3px);background-size:22px 22px;min-height:calc(100vh - 76px);display:flex;align-items:center;overflow:hidden;border-bottom:4px solid #000}
+.hero .wrap{width:100%;text-align:center;position:relative;padding-top:40px;padding-bottom:70px}
+.rope{position:absolute;top:-40px;width:3px;height:220px;background:#000}
+.rope.a{left:12%;transform:rotate(-3deg)}.rope.b{right:12%;transform:rotate(3deg)}
+.hi{font-weight:800;letter-spacing:.12em;font-size:clamp(16px,2vw,22px);text-transform:uppercase;margin-bottom:22px}
+.sign{position:relative;display:inline-block;margin:0 auto}
+.blk{position:absolute;border:3px solid #000}
+.blk.k1{background:var(--p);width:90px;height:70px;left:14%;top:-34px}
+.blk.k2{background:var(--b);width:130px;height:110px;right:14%;bottom:-70px}
+.blk.k3{background:var(--g);width:80px;height:46px;left:52%;bottom:-40px}
+.plate{position:relative;background:#fff;border:4px solid #000;box-shadow:10px 10px 0 #000;padding:clamp(10px,2vw,18px) clamp(16px,3vw,34px);transform:rotate(-2deg)}
+.plate h1{font-size:clamp(34px,7.4vw,92px);font-weight:900;line-height:.95;letter-spacing:-.04em;text-transform:uppercase}
+.plate::before,.plate::after{content:"";position:absolute;top:10px;width:10px;height:10px;border-radius:50%;background:#000}
+.plate::before{left:12px}.plate::after{right:12px}
+.role{position:relative;display:inline-block;margin-top:26px;background:var(--p);color:#fff;border:4px solid #000;box-shadow:var(--sh);padding:8px 18px;font-weight:800;font-size:clamp(18px,2.6vw,30px);transform:rotate(1deg);min-height:1.6em}
+.caret{display:inline-block;width:3px;height:1em;background:#fff;vertical-align:-3px;margin-left:3px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.where{margin-top:18px;font-weight:700}
+.cta{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:30px}
+.down{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);animation:bounce 1.6s infinite}
+@keyframes bounce{50%{transform:translate(-50%,8px)}}
+@media(max-width:600px){.bio,.pc p.d{text-align:left}.cta .btn:not(.ico){order:-1;width:100%}.rope{display:none}.blk.k1{left:0}.blk.k2{right:0;width:90px;height:80px}}
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,80px);align-items:start}
+@media(max-width:860px){.about{grid-template-columns:1fr}}
+.photo{position:relative;max-width:min(360px,80%);margin:0 auto;width:100%}
+.photo .back{position:absolute;inset:0;background:var(--y);border:3px solid #000;transform:rotate(6deg) translate(14px,10px)}
+.photo .front{position:relative;aspect-ratio:1;border:4px solid #000;background:linear-gradient(160deg,var(--b),var(--u));display:grid;place-items:center;transform:rotate(-3deg);box-shadow:var(--sh2);overflow:hidden}
+.photo .front img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 35%}
+.photo .front b{font-size:clamp(80px,12vw,130px);font-weight:900;color:#fff;-webkit-text-stroke:3px #000;letter-spacing:-.05em}
+.photo .tagc{position:absolute;bottom:18px;left:-10px;background:var(--g);border:3px solid #000;box-shadow:var(--sh);font-weight:800;padding:6px 12px;transform:rotate(-6deg);font-size:14px}
+.intro{font-size:clamp(22px,2.8vw,30px);font-weight:900;text-transform:uppercase;line-height:1.15}
+.intro mark{background:var(--y);padding:0 6px;border:2px solid #000}
+.intro .hl{color:var(--b)}
+.bio{margin-top:18px;border-left:5px solid var(--p);padding-left:16px;color:#333;text-align:justify}
+.bio p+p{margin-top:10px}
+.sub{margin:26px 0 14px;font-weight:900;text-transform:uppercase;font-size:16px}
+.tl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:14px}
+.tli{background:#fff;padding:14px}
+.tli time{display:inline-block;font-size:12px;font-weight:800;border:2px solid #000;padding:2px 8px;margin-bottom:8px;white-space:nowrap}
+.tli b{display:block;font-size:15px;line-height:1.3}
+.tli span{font-size:13px;color:#444}
+.edu{margin-top:14px;background:#fff;padding:14px 16px;display:flex;align-items:center;gap:14px}
+.edu i{width:46px;height:46px;flex:none;display:grid;place-items:center;background:var(--u);color:#fff;border:2px solid #000}
+.edu i svg{width:22px;height:22px}
+.edu small{display:block;color:#444;font-weight:600}
+/* projects */
+.proj{background:var(--b);border-top:4px solid #000;border-bottom:4px solid #000}
+.phead{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:40px}
+.phead .ttl{margin:0}
+.arrows{display:flex;gap:10px}
+.arrows .btn{background:var(--w);width:52px;padding:0}
+.track{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 10px 20px 6px;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.pc{flex:0 0 min(340px,84%);scroll-snap-align:start;background:#fff;border:4px solid #000;box-shadow:var(--sh2);display:flex;flex-direction:column}
+.cover{height:170px;border-bottom:4px solid #000;position:relative;overflow:hidden;padding:16px;display:flex;flex-direction:column;justify-content:space-between}
+.cover .chip{align-self:flex-start;background:#fff;border:2px solid #000;font-weight:800;font-size:12px;padding:3px 8px;text-transform:uppercase}
+.cover .met{font-size:46px;font-weight:900;letter-spacing:-.04em;line-height:1;color:#fff;-webkit-text-stroke:2px #000;text-shadow:3px 3px 0 #000}
+.cover .met small{display:block;font-size:13px;letter-spacing:0;-webkit-text-stroke:0;text-shadow:none;color:#000;background:#fff;border:2px solid #000;padding:2px 6px;margin-top:8px;width:max-content;max-width:100%}
+.cover .deco{position:absolute;right:-20px;top:-20px;width:120px;height:120px;border:4px solid #000;border-radius:50%;opacity:.9}
+.pc .bd{padding:18px;display:flex;flex-direction:column;gap:10px;flex:1}
+.pc h3{font-size:18px;font-weight:900;text-transform:uppercase;line-height:1.2}
+.pc .org{font-size:13px;font-weight:700;color:#555}
+.pc p.d{font-size:14px;text-align:justify}
+.pc .acts{display:flex;gap:10px;margin-top:auto;padding-top:6px}
+.pc .acts .btn{min-height:42px;font-size:13px;padding:0 14px;flex:1}
+.dots{display:flex;justify-content:center;gap:8px;margin-top:8px}
+.dots button{width:14px;height:14px;border:2px solid #000;background:#fff;padding:0;cursor:pointer}
+.dots button[aria-current=true]{background:var(--y);width:30px}
+/* skills */
+.marq{overflow:hidden;padding:8px 0 14px}
+.mt{display:flex;gap:18px;width:max-content;animation:run 38s linear infinite}
+.marq.rv .mt{animation-direction:reverse}
+.marq:hover .mt{animation-play-state:paused}
+@keyframes run{to{transform:translateX(-50%)}}
+.sk{width:128px;height:118px;flex:none;background:#fff;border:3px solid #000;box-shadow:var(--sh);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:8px;text-align:center}
+.sk svg{width:34px;height:34px}
+.sk span{font-size:11px;font-weight:800;text-transform:uppercase;line-height:1.2}
+/* certs */
+.certs{background:var(--y);border-top:4px solid #000;border-bottom:4px solid #000}
+.cg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:28px}
+.cc{background:#fff;border:4px solid #000;box-shadow:var(--sh2);padding:16px;display:flex;flex-direction:column;gap:14px}
+.cimg{display:block;width:100%;aspect-ratio:1.414;object-fit:cover;object-position:top;border:3px solid #000;background:#fff;cursor:zoom-in}
+.cc h3{font-size:15px;font-weight:900;text-transform:uppercase;line-height:1.25}
+.cc .meta{display:flex;flex-wrap:wrap;gap:6px;font-size:12px;font-weight:800}
+.cc .meta span{border:2px solid #000;padding:1px 8px;background:#fff}
+.cc .meta span.k{background:var(--g)}
+.cc .btn{margin-top:auto}
+.cf{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:-16px 0 34px}
+.cf button{min-height:42px;padding:0 16px;font-size:13px;background:#fff}
+.cf button[aria-pressed=true]{background:#000;color:#fff}
+.cmore{display:flex;justify-content:center;margin-top:36px}
+.mimg{display:block;width:100%;border:3px solid #000;margin-bottom:14px}
+.mrow{display:grid;grid-template-columns:110px minmax(0,1fr);gap:8px;font-size:15px;padding:6px 0;border-bottom:2px dashed #ddd}
+.mrow b{font-weight:800}
+.paper{aspect-ratio:1.42;border:2px solid #000;background:#fff;position:relative;padding:12% 10% 8%;display:flex;flex-direction:column;align-items:flex-start;gap:5px;overflow:hidden}
+.paper::before{content:"";position:absolute;inset:6px;border:1px solid #bbb}
+.paper .rib{position:absolute;right:8%;top:0;width:34px;height:52px;clip-path:polygon(0 0,100% 0,100% 100%,50% 80%,0 100%)}
+.paper small{font-size:10px;font-weight:800;letter-spacing:.08em;color:#666}
+.paper b{font-size:clamp(13px,1.4vw,15px);line-height:1.2;font-weight:900;text-transform:uppercase}
+.paper em{font-style:normal;font-size:11px;color:#444}
+.paper .ln{width:40%;height:2px;background:#000;margin-top:auto}
+.cc .btn{width:100%}
+/* stats */
+.stats{background:var(--p);border-bottom:4px solid #000}
+.sg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:24px}
+.st{border:4px solid #000;box-shadow:var(--sh2);padding:22px;background:#fff}
+.st .top{display:flex;justify-content:space-between;align-items:center;font-weight:900;text-transform:uppercase;font-size:15px}
+.st .top svg{width:24px;height:24px}
+.st b{display:block;font-size:clamp(44px,5vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1;margin:14px 0 6px;white-space:nowrap}
+.st small{font-weight:800;font-size:12px;text-transform:uppercase}
+.bars{margin-top:32px;background:#fff;border:4px solid #000;box-shadow:var(--sh2);padding:clamp(18px,3vw,28px)}
+.bars h3{font-weight:900;text-transform:uppercase;font-size:18px;margin-bottom:18px}
+.br{display:grid;grid-template-columns:190px minmax(0,1fr) 64px;gap:12px;align-items:center;margin-bottom:12px;font-weight:700;font-size:14px}
+.br .tr{height:26px;border:3px solid #000;background:#eee}
+.br .tr i{display:block;height:100%;border-right:3px solid #000;width:0;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.br .v{text-align:right;font-weight:900;white-space:nowrap}
+@media(max-width:560px){.br{grid-template-columns:minmax(0,1fr) 56px}.br .tr{grid-column:1/-1;grid-row:2}}
+.note{font-size:12px;color:#444;margin-top:6px}
+/* contact */
+.ct{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px}
+.ci{display:flex;align-items:center;gap:14px;background:#fff;padding:18px;border:4px solid #000;box-shadow:var(--sh2);transition:transform .15s,box-shadow .15s}
+.ci:hover{transform:translate(-3px,-3px);box-shadow:11px 11px 0 #000}
+.ci i{width:52px;height:52px;flex:none;display:grid;place-items:center;border:3px solid #000}
+.ci i svg{width:24px;height:24px}
+.ci small{display:block;font-weight:800;text-transform:uppercase;font-size:12px}
+.ci b{overflow-wrap:anywhere}
+footer{background:#000;color:#fff;padding:30px 0}
+footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer .logo{font-size:24px;margin:0}
+footer .logo span{color:#000}
+.soc{display:flex;gap:12px}
+.soc a{width:44px;height:44px;display:grid;place-items:center;border:2px solid #fff;color:#fff}
+.soc a svg{width:20px;height:20px}
+footer p{font-weight:700;font-size:13px}
+/* modal */
+.modal{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.6);display:none;align-items:center;justify-content:center;padding:16px}
+.modal.open{display:flex}
+.mb{background:#fff;border:4px solid #000;box-shadow:12px 12px 0 #000;max-width:820px;width:100%;max-height:88vh;overflow:auto}
+.mh{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:18px 20px;border-bottom:4px solid #000}
+.mh h3{font-weight:900;text-transform:uppercase;font-size:20px;line-height:1.2}
+.mh small{display:block;font-weight:700;color:#555;margin-top:4px}
+.mh .btn{background:var(--p);color:#fff;width:44px;min-height:44px;padding:0;flex:none}
+.mc{padding:18px 20px 22px}
+.mc ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.mc li{border:2px solid #000;padding:10px 12px;background:#fafafa;font-size:15px}
+/* bot */
+.fab{position:fixed;right:18px;bottom:18px;z-index:50;width:60px;height:60px;border-radius:50%;background:var(--y);border:3px solid #000;box-shadow:var(--sh);cursor:pointer;display:grid;place-items:center}
+.fab svg{width:26px;height:26px}
+.chat{position:fixed;right:18px;bottom:92px;z-index:50;width:min(370px,calc(100vw - 36px));height:min(520px,calc(100vh - 130px));background:#fff;border:4px solid #000;box-shadow:var(--sh2);display:none;flex-direction:column}
+.chat.open{display:flex}
+.chat header{background:var(--u);color:#fff;border-bottom:4px solid #000;padding:10px 12px;display:flex;align-items:center;gap:10px}
+.chat header .av{width:38px;height:38px;background:var(--y);border:2px solid #000;color:#000;display:grid;place-items:center;font-weight:900}
+.chat header div{flex:1;line-height:1.2}
+.chat header small{display:block;font-size:12px;opacity:.9}
+.chat header button{background:#fff;color:#000;border:2px solid #000;width:40px;height:40px;font-size:20px;font-weight:900;cursor:pointer}
+.msgs{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:10px;background:var(--bg)}
+.m{max-width:86%;padding:9px 12px;border:2px solid #000;font-size:14px;white-space:pre-line}
+.m.bot{background:#fff;align-self:flex-start;box-shadow:3px 3px 0 #000}
+.m.me{background:var(--g);align-self:flex-end;box-shadow:3px 3px 0 #000}
+.quick{display:flex;gap:6px;flex-wrap:wrap;padding:8px 12px;border-top:2px solid #000}
+.quick button{border:2px solid #000;background:var(--y);font:700 12px Inter,sans-serif;padding:6px 10px;cursor:pointer;min-height:34px}
+.chat form{display:flex;gap:8px;padding:10px 12px;border-top:4px solid #000}
+.chat input{flex:1;font:16px Inter,sans-serif;padding:8px 10px;border:3px solid #000;min-height:44px}
+.chat form .btn{background:var(--p);color:#fff;min-height:44px;padding:0 14px}
+/* reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .6s,transform .6s}
+.rv.in{opacity:1;transform:none}
+.ttl.rv h2{transform:rotate(-2deg) scale(.8)}.ttl.rv.in h2{transform:rotate(-2deg)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="#home">Mamduh<br><span>Aisy</span></a>
+  <div class="menu" id="menu">
+    <a href="#home">Home</a><a href="#about" data-i="nAbout"></a><a href="#projects" data-i="nProj"></a><a href="#skills" data-i="nSkill"></a><a href="#certificates" data-i="nCert"></a><a href="#stats" data-i="nStat"></a><a href="#contact" data-i="nCont"></a>
+  </div>
+  <button class="btn lang" id="lang" aria-label="Ganti bahasa">EN</button>
+  <button class="btn burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg width="22" height="22" viewBox="0 0 24 24" stroke="#000" stroke-width="3"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+</div></nav>
+
+<section class="hero" id="home"><div class="wrap">
+  <i class="rope a"></i><i class="rope b"></i>
+  <p class="hi" data-i="hi"></p>
+  <div class="sign">
+    <i class="blk k1"></i><i class="blk k2"></i><i class="blk k3"></i>
+    <div class="plate"><h1>Mamduh Rihadatul Aisy</h1></div>
+  </div><br>
+  <span class="role"><span id="type"></span><i class="caret"></i></span>
+  <p class="where">📍 Kota Cirebon, Jawa Barat</p>
+  <div class="cta">
+    <a class="btn ico" style="background:var(--g)" href="https://wa.me/6285722392425" target="_blank" rel="noopener" aria-label="WhatsApp" data-svg="wa"></a>
+    <a class="btn ico" style="background:var(--u);color:#fff" href="mailto:aisyimel@gmail.com" aria-label="Email" data-svg="mail"></a>
+    <a class="btn" style="background:var(--b);color:#fff;min-height:52px;padding:0 30px" href="#projects" data-i="cta"></a>
+    <a class="btn ico" style="background:var(--p);color:#fff" href="https://www.linkedin.com/in/mamduhrihadatul-aisy-450597312" target="_blank" rel="noopener" aria-label="LinkedIn" data-svg="li"></a>
+  </div>
+  <a class="down" href="#about" aria-label="Gulir ke bawah"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="3"><path d="m6 9 6 6 6-6"/></svg></a>
+</div></section>
+
+<section class="sec" id="about"><div class="wrap">
+  <div class="ttl rv"><h2 style="background:var(--p);color:#fff" data-i="tAbout"></h2></div>
+  <div class="about">
+    <div class="photo rv"><div class="back"></div><div class="front"><img src="foto.jpg" alt="Foto Mamduh Rihadatul Aisy" width="280" height="280"></div><span class="tagc">Content Creator ✦</span></div>
+    <div class="rv">
+      <p class="intro" data-i="intro"></p>
+      <div class="bio"><p data-i="bio1"></p><p data-i="bio2"></p></div>
+      <p class="sub" data-i="career"></p>
+      <div class="tl" id="tl"></div>
+      <div class="edu box"><i data-svg="cap"></i><div><b>Politeknik Siber Cerdika Internasional</b><small data-i="eduS"></small></div></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec proj" id="projects"><div class="wrap">
+  <div class="phead">
+    <div class="ttl l rv"><h2 style="background:#fff" data-i="tProj"></h2></div>
+    <div class="arrows"><button class="btn" id="prev" aria-label="Sebelumnya"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="3"><path d="m15 6-6 6 6 6"/></svg></button><button class="btn" id="next" aria-label="Berikutnya"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="3"><path d="m9 6 6 6-6 6"/></svg></button></div>
+  </div>
+  <div class="track" id="track"></div>
+  <div class="dots" id="dots"></div>
+</div></section>
+
+<section class="sec" id="skills">
+  <div class="wrap"><div class="ttl rv"><h2 style="background:var(--g)" data-i="tSkill"></h2></div></div>
+  <div class="marq"><div class="mt" id="m1"></div></div>
+  <div class="marq rv2 rv" style="margin-top:10px"><div class="mt" id="m2" style="animation-direction:reverse"></div></div>
+</section>
+
+<section class="sec certs" id="certificates"><div class="wrap">
+  <div class="ttl rv"><h2 style="background:#fff" data-i="tCert"></h2></div>
+  <div class="cf" id="cf"></div>
+  <div class="cg" id="cg"></div>
+  <div class="cmore"><button class="btn" style="background:var(--p);color:#fff" id="cmore"></button></div>
+</div></section>
+
+<section class="sec stats" id="stats"><div class="wrap">
+  <div class="ttl rv"><h2 style="background:var(--y)" data-i="tStat"></h2></div>
+  <div class="sg" id="sg"></div>
+  <div class="bars rv"><h3 data-i="barT"></h3><div id="bars"></div><p class="note" data-i="barN"></p></div>
+</div></section>
+
+<section class="sec" id="contact"><div class="wrap">
+  <div class="ttl rv"><h2 style="background:var(--b);color:#fff" data-i="tCont"></h2></div>
+  <div class="ct">
+    <a class="ci rv" href="https://wa.me/6285722392425" target="_blank" rel="noopener"><i style="background:var(--g)" data-svg="wa"></i><div><small>WhatsApp</small><b>0857-2239-2425</b></div></a>
+    <a class="ci rv" href="mailto:aisyimel@gmail.com"><i style="background:var(--y)" data-svg="mail"></i><div><small>Email</small><b>aisyimel@gmail.com</b></div></a>
+    <a class="ci rv" href="https://www.linkedin.com/in/mamduhrihadatul-aisy-450597312" target="_blank" rel="noopener"><i style="background:var(--b);color:#fff" data-svg="li"></i><div><small>LinkedIn</small><b>mamduhrihadatul-aisy</b></div></a>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <a class="logo" href="#home">Mamduh <span>Aisy</span></a>
+  <div class="soc">
+    <a href="https://www.linkedin.com/in/mamduhrihadatul-aisy-450597312" target="_blank" rel="noopener" aria-label="LinkedIn" style="background:var(--b)" data-svg="li"></a>
+    <a href="mailto:aisyimel@gmail.com" aria-label="Email" style="background:var(--p)" data-svg="mail"></a>
+    <a href="https://wa.me/6285722392425" target="_blank" rel="noopener" aria-label="WhatsApp" style="background:#00c853" data-svg="wa"></a>
+  </div>
+  <p>© 2026 MAMDUH RIHADATUL AISY</p>
+</div></footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mt"><div class="mb">
+  <div class="mh"><div><h3 id="mt"></h3><small id="ms"></small></div><button class="btn" id="mx" aria-label="Tutup">✕</button></div>
+  <div class="mc" id="mc"></div>
+</div></div>
+
+<button class="fab" id="fab" aria-label="Buka AisyBot" aria-expanded="false" aria-controls="chat"><svg viewBox="0 0 24 24" fill="#000"><path d="M12 3C6.5 3 2 6.8 2 11.5c0 2.4 1.2 4.6 3.1 6.1L4 21l4.2-2c1.2.4 2.5.6 3.8.6 5.5 0 10-3.8 10-8.5S17.5 3 12 3zM7.5 12.8a1.3 1.3 0 1 1 0-2.6 1.3 1.3 0 0 1 0 2.6zm4.5 0a1.3 1.3 0 1 1 0-2.6 1.3 1.3 0 0 1 0 2.6zm4.5 0a1.3 1.3 0 1 1 0-2.6 1.3 1.3 0 0 1 0 2.6z"/></svg></button>
+<div class="chat" id="chat" role="dialog" aria-label="AisyBot">
+  <header><span class="av">A</span><div><b>AisyBot</b><small data-i="botS"></small></div><button id="cx" aria-label="Tutup">✕</button></header>
+  <div class="msgs" id="msgs" aria-live="polite"></div>
+  <div class="quick" id="quick"></div>
+  <form id="f"><input id="q" autocomplete="off" aria-label="Pertanyaan"><button class="btn" data-i="send"></button></form>
+</div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const I={
+ wa:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.2.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3z"/></svg>',
+ li:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.2 1.5-2.2 2.9V21H9z"/></svg>',
+ mail:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="5" width="18" height="14"/><path d="m3 7 9 6 9-6"/></svg>',
+ cap:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg>',
+ ig:'<svg viewBox="0 0 24 24" fill="none" stroke="#e1306c" stroke-width="2.4"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#e1306c"/></svg>',
+ tt:'<svg viewBox="0 0 24 24" fill="#000"><path d="M16 3c.3 2.2 1.7 3.7 4 4v3a7 7 0 0 1-4-1.3V15a6 6 0 1 1-6-6v3.2A2.8 2.8 0 1 0 12.8 15V3z"/></svg>',
+ fb:'<svg viewBox="0 0 24 24" fill="#1877f2"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v8h4v-8h3l1-4h-4V8z"/></svg>',
+ lk:'<svg viewBox="0 0 24 24" fill="#0a66c2"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.2 1.5-2.2 2.9V21H9z"/></svg>',
+ cal:'<svg viewBox="0 0 24 24" fill="none" stroke="#ff006e" stroke-width="2.4"><rect x="3" y="5" width="18" height="16"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>',
+ pen:'<svg viewBox="0 0 24 24" fill="none" stroke="#8338ec" stroke-width="2.4"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="m13 7 4 4"/></svg>',
+ pal:'<svg viewBox="0 0 24 24" fill="none" stroke="#ff9f1c" stroke-width="2.4"><path d="M12 3a9 9 0 0 0 0 18c1.5 0 2-1 2-2s-1-1.5-1-2.5 1-1.5 2-1.5h2a4 4 0 0 0 4-4c0-4.4-4-8-9-8z"/><circle cx="7.5" cy="11" r="1.3" fill="#ff9f1c"/><circle cx="11" cy="7" r="1.3" fill="#ff9f1c"/><circle cx="16" cy="8" r="1.3" fill="#ff9f1c"/></svg>',
+ cam:'<svg viewBox="0 0 24 24" fill="none" stroke="#3a86ff" stroke-width="2.4"><rect x="2" y="6" width="14" height="12"/><path d="m16 10 6-3v10l-6-3z"/></svg>',
+ cut:'<svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.4"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg>',
+ srch:'<svg viewBox="0 0 24 24" fill="none" stroke="#00b347" stroke-width="2.6"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>',
+ chart:'<svg viewBox="0 0 24 24" fill="none" stroke="#3a86ff" stroke-width="2.6"><path d="M3 3v18h18"/><path d="m7 14 4-4 3 3 6-6"/></svg>',
+ ppl:'<svg viewBox="0 0 24 24" fill="none" stroke="#ff006e" stroke-width="2.4"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.5 3-6 7-6s7 2.5 7 6"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14c3 0 5 2 5 5"/></svg>',
+ mega:'<svg viewBox="0 0 24 24" fill="none" stroke="#8338ec" stroke-width="2.4"><path d="M3 10v4h4l8 5V5L7 10z"/><path d="M19 9a4 4 0 0 1 0 6"/></svg>',
+ news:'<svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.4"><rect x="3" y="4" width="18" height="16"/><path d="M7 8h10M7 12h10M7 16h6"/></svg>',
+ mic:'<svg viewBox="0 0 24 24" fill="none" stroke="#ff006e" stroke-width="2.4"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>',
+ cms:'<svg viewBox="0 0 24 24" fill="none" stroke="#3a86ff" stroke-width="2.4"><rect x="3" y="4" width="18" height="16"/><path d="M3 9h18M8 9v11"/></svg>',
+ meta:'<svg viewBox="0 0 24 24" fill="none" stroke="#0866ff" stroke-width="2.6"><path d="M3 15c0-4 2-8 4.5-8 3.5 0 6 10 9.5 10 2 0 4-2 4-5s-2-5-4-5c-3.5 0-6 10-9.5 10C5 17 3 16 3 15z"/></svg>',
+ star:'<svg viewBox="0 0 24 24" fill="#ffd600" stroke="#000" stroke-width="1.8"><path d="m12 2 3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg>',
+ brief:'<svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.4"><rect x="3" y="7" width="18" height="13"/><path d="M8 7V4h8v3M3 12h18"/></svg>',
+ grow:'<svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.6"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>'
+};
+const svgFill=()=>document.querySelectorAll('[data-svg]').forEach(e=>{e.innerHTML=I[e.dataset.svg]});
+
+const T={
+ id:{nAbout:'Tentang',nProj:'Pengalaman',nSkill:'Keahlian',nCert:'Sertifikat',nStat:'Statistik',nCont:'Kontak',hi:'Halo, saya',cta:'Lihat karya saya',
+  tAbout:'Tentang Saya',intro:'Saya <span class="hl">Mamduh Rihadatul Aisy</span>, <mark>kreator konten & jurnalis</mark>',
+  bio1:'Berawal sebagai penulis konten dan jurnalis magang — turun ke lapangan, mewawancarai narasumber, dan menulis berita ramah SEO — saya berkembang menjadi editor CMS, desainer grafis, hingga kini memimpin strategi media sosial di LSP MSDM Talenta Gemilang.',
+  bio2:'Fokus saya membangun brand awareness dan komunitas secara organik, merancang kalender konten yang relevan, menghasilkan leads lewat konten berbasis konversi, serta mengevaluasi performa dengan data.',
+  career:'Karier saya',eduS:'Bisnis Digital',tProj:'Pengalaman Saya',detail:'Detail',tSkill:'Keahlian',tCert:'Sertifikat',tStat:'Statistik Audiens',
+  barT:'Pengikut per platform yang dikelola',barN:'Jumlah pengikut akun Beritrust Media, This Cirebon, dan LSP MSDM Talenta Gemilang.',tCont:'Hubungi Saya',botS:'Asisten portofolio · online',send:'Kirim',ph:'Tulis pertanyaan…',
+  roles:['Social Media Manager','Digital Content Creator','Graphic Designer','Jurnalis & Penulis'],now:'Sekarang',certBy:'SERTIFIKAT',certOf:'diberikan kepada Mamduh Rihadatul Aisy',
+  all:'Semua',seeAll:'Lihat semua',less:'Tampilkan lebih sedikit',issuer:'Penerbit',date:'Tanggal',type:'Jenis',info:'Keterangan',pts:'poin',
+  q:['Pengalaman','Keahlian','Pencapaian','Pendidikan','Kontak'],hello:'Halo! Saya AisyBot 👋 Mau tahu apa tentang Aisy?',miss:'Maaf, saya belum punya jawaban untuk itu. Coba tanya soal pengalaman, keahlian, pendidikan, sertifikat, atau kontak.'},
+ en:{nAbout:'About',nProj:'Experience',nSkill:'Skills',nCert:'Certificates',nStat:'Stats',nCont:'Contact',hi:"Hello, I'm",cta:'View my work',
+  tAbout:'About Me',intro:"I'm <span class=\"hl\">Mamduh Rihadatul Aisy</span>, <mark>content creator & journalist</mark>",
+  bio1:'I started as a content writer and journalist intern — reporting in the field, interviewing sources and writing SEO-friendly news — then grew into a CMS editor, graphic designer, and now lead social media strategy at LSP MSDM Talenta Gemilang.',
+  bio2:'I focus on growing brand awareness and communities organically, planning relevant content calendars, generating leads through conversion-driven content, and evaluating performance with data.',
+  career:'My career',eduS:'Digital Business',tProj:'My Experience',detail:'Details',tSkill:'Skills',tCert:'Certificates',tStat:'Audience Stats',
+  barT:'Followers per managed platform',barN:'Follower counts for Beritrust Media, This Cirebon and LSP MSDM Talenta Gemilang accounts.',tCont:'Contact Me',botS:'Portfolio assistant · online',send:'Send',ph:'Type a question…',
+  roles:['Social Media Manager','Digital Content Creator','Graphic Designer','Journalist & Writer'],now:'Present',certBy:'CERTIFICATE',certOf:'awarded to Mamduh Rihadatul Aisy',
+  all:'All',seeAll:'See all',less:'Show less',issuer:'Issuer',date:'Date',type:'Type',info:'Notes',pts:'points',
+  q:['Experience','Skills','Achievements','Education','Contact'],hello:"Hi! I'm AisyBot 👋 What would you like to know about Aisy?",miss:"Sorry, I don't have an answer for that yet. Try asking about experience, skills, education, certificates or contact."}
+};
+
+const TL=[['Mei 2025','May 2025',1,'Social Media Manager','LSP MSDM Talenta Gemilang','--y'],['Des 2024 – Mei 2025','Dec 2024 – May 2025',0,'Desainer Grafis|Graphic Designer','LSP MSDM Talenta Gemilang','--g'],['Des 2023 – Des 2024','Dec 2023 – Dec 2024',0,'Social Media Manager','Beritrust Media','--p'],['Jul 2023 – Okt 2024','Jul 2023 – Oct 2024',0,'CMS Editor','PT. Promedia Teknologi Indonesia','--b'],['Jul – Okt 2024','Jul – Oct 2024',0,'Journalist Intern','Kuningan Mass','--u'],['Des 2022','Dec 2022',1,'Web Content Writer','Kompasiana','--y']];
+
+const P=[
+ {t:'Social Media Manager',o:'LSP MSDM Talenta Gemilang · Mei 2025 – Sekarang|LSP MSDM Talenta Gemilang · May 2025 – Present',c:'--y',chip:'Multi-platform',m:'25K',ms:'Pengikut Instagram|Instagram followers',
+  d:'Merancang dan mengoptimalkan strategi konten multi-platform untuk brand awareness dan komunitas di bidang MSDM/HR.|Designing and optimising multi-platform content strategy to grow brand awareness and the HR community.',
+  l:['Audiens tumbuh organik: 25 ribu pengikut Instagram, 7 ribu LinkedIn, dan 5 ribu TikTok.|Grew audiences organically: 25K Instagram, 7K LinkedIn and 5K TikTok followers.','Menginisiasi komunitas HR lewat Instagram Broadcast Channel dan Grup LinkedIn, masing-masing kini beranggotakan ratusan profesional.|Started HR communities on Instagram Broadcast Channels and LinkedIn Groups, each now with hundreds of professionals.','Kalender konten bulanan untuk memposisikan perusahaan sebagai thought leader di sertifikasi & pelatihan HR.|Monthly content calendars positioning the company as a thought leader in HR certification and training.','Kampanye konten berbasis konversi yang konsisten menghasilkan leads berkualitas untuk tim marketing.|Conversion-driven content campaigns that consistently generate quality leads for the marketing team.','Memantau metrik performa, evaluasi berbasis data, dan menyelaraskan konten dengan tujuan bisnis.|Tracking performance metrics, data-driven evaluation and aligning content with business goals.']},
+ {t:'Desainer Grafis|Graphic Designer',o:'LSP MSDM Talenta Gemilang · Des 2024 – Mei 2025|LSP MSDM Talenta Gemilang · Dec 2024 – May 2025',c:'--g',chip:'Brand identity',m:'B2B',ms:'Company profile & pitch',
+  d:'Membangun identitas visual perusahaan dari dasar dan merancang seluruh aset kreatif untuk branding dan pemasaran digital.|Built the company’s visual identity from scratch and designed all creative assets for branding and digital marketing.',
+  l:['Identitas visual dan panduan branding yang konsisten di berbagai platform.|A consistent visual identity and brand guidelines across platforms.','Materi promosi cetak & digital: flyer, aset landing page, dan kebutuhan situs web.|Print and digital promo materials: flyers, landing page assets and website needs.','Company profile dan materi presentasi kerja sama komersial untuk klien B2B.|Company profile and commercial partnership decks for B2B clients.','Mengubah ide kreatif menjadi grafis komunikatif untuk konten media sosial.|Turning creative ideas into clear graphics for social media content.']},
+ {t:'Social Media Manager',o:'Beritrust Media · Des 2023 – Des 2024|Beritrust Media · Dec 2023 – Dec 2024',c:'--p',chip:'News media',m:'105K',ms:'Total audiens|Total audience',
+  d:'Memimpin manajemen dan strategi konten digital Beritrust Media di Instagram, TikTok, dan Facebook.|Led digital content management and strategy for Beritrust Media on Instagram, TikTok and Facebook.',
+  l:['Mengelola 80 ribu pengikut Instagram, 15 ribu TikTok, dan 10 ribu Facebook.|Managed 80K Instagram, 15K TikTok and 10K Facebook followers.','Strategi konten harian berbasis berita terkini yang adaptif terhadap tren.|Daily content strategy built on breaking news and current trends.','Produksi end-to-end: liputan lapangan, pengambilan video, editing, hingga penerbitan.|End-to-end production: field reporting, filming, editing and publishing.','Analisis performa konten berkala untuk memperluas jangkauan audiens.|Regular performance analysis to widen audience reach.']},
+ {t:'CMS Editor Beritrust.com',o:'PT. Promedia Teknologi Indonesia · Jul 2023 – Okt 2024|PT. Promedia Teknologi Indonesia · Jul 2023 – Oct 2024',c:'--b',chip:'SEO & editorial',m:'SEO',ms:'Keyword research',
+  d:'Editor berita digital berbasis SEO dan optimalisasi performa artikel di mesin pencari.|Digital news editor focused on SEO and article performance in search engines.',
+  l:['Riset kata kunci untuk menentukan topik berita yang potensial dan tren.|Keyword research to find promising and trending news topics.','Menulis, menyunting, dan mengurasi artikel sesuai standar editorial dan kaidah SEO.|Writing, editing and curating articles to editorial and SEO standards.','Mengelola unggahan dan visualisasi artikel lewat CMS hingga publikasi final.|Managing uploads and article visuals in the CMS through to publication.']},
+ {t:'Journalist & Content Creator Intern',o:'Kuningan Mass · Jul – Okt 2024|Kuningan Mass · Jul – Oct 2024',c:'--u',chip:'Field reporting',m:'3 bln|3 mo',ms:'Magang liputan|Reporting internship',
+  d:'Produksi berita jurnalistik dan konten kreatif untuk media sosial resmi Kuninganmass.|Produced news stories and creative content for Kuninganmass’ official social media.',
+  l:['Meliput agenda penting termasuk kegiatan Pj Bupati Kuningan dan instansi pemerintahan.|Covered key events including the acting Regent of Kuningan and government agencies.','Menyusun draf berita hasil liputan untuk disunting jurnalis senior.|Drafted news from field coverage for senior journalists to edit.','Konten kreatif berbasis liputan untuk meningkatkan engagement.|Creative coverage-based content to lift engagement.','Videografer segmen ulasan makanan "Bikin Nagih".|Videographer for the "Bikin Nagih" food review segment.']},
+ {t:'Content Writer',o:'Beritrust Media (Jul 2022 – Des 2023) · Kompasiana (Des 2022 – Sekarang)|Beritrust Media (Jul 2022 – Dec 2023) · Kompasiana (Dec 2022 – Present)',c:'--y',chip:'Writing',m:'4+ th|4+ yrs',ms:'Menulis di Kompasiana|Writing on Kompasiana',
+  d:'Menulis berita dan artikel informatif yang ramah SEO, dengan liputan langsung dari berbagai sumber terpercaya.|Writing informative, SEO-friendly news and articles from first-hand reporting and trusted sources.',
+  l:['Liputan lapangan, wawancara narasumber, dan pengumpulan data yang akurat.|Field reporting, interviewing sources and gathering accurate data.','Menulis, menyunting, dan menerbitkan berita harian serta feature untuk Beritrust.com.|Writing, editing and publishing daily news and features for Beritrust.com.','Menerapkan SEO on-page untuk meningkatkan visibilitas artikel.|Applying on-page SEO to improve article visibility.','Mengolah tren isu terkini menjadi ide konten yang relevan.|Turning current issues into relevant content ideas.']}];
+
+const S1=[['ig','Instagram'],['tt','TikTok'],['fb','Facebook'],['lk','LinkedIn'],['cal','Content Calendar'],['pen','Copywriting'],['ppl','Community'],['grow','Lead Generation'],['chart','Analytics'],['mega','Social Media Marketing']];
+const S2=[['pal','Graphic Design'],['star','Brand Identity'],['brief','Company Profile'],['cam','Videography'],['cut','Video Editing'],['srch','SEO On-page'],['news','Journalism'],['mic','Interview'],['cms','CMS Editor'],['meta','Meta Ads']];
+
+const CE=[
+ ['Certificate of Competency — Konten Kreator','Asosiasi Content Creator Indonesia','18 Mei 2026|18 May 2026','k','Dinyatakan kompeten di bidang Konten Kreator dengan predikat Spesialis Analis Konten & Fotografi.|Declared competent as a Content Creator, qualified as Content Analyst & Photography Specialist.'],
+ ['B2B Social Media Specialist: Syntax','Eduwork','29 Agu 2026|29 Aug 2026','b','Bootcamp 15 Juli – 10 Agustus 2026.|Bootcamp, 15 July – 10 August 2026.'],
+ ['Strategi Social Selling untuk UMKM','Komdigi · Digital Entrepreneurship Academy','10 Agu 2025|10 Aug 2025','p','Digital Talent Scholarship 2025, 4 jam pelatihan.|Digital Talent Scholarship 2025, 4 hours of training.'],
+ ['Bootcamp Digital Marketing','Special Skill','10 Agu 2025|10 Aug 2025','b','Sertifikat kompetensi atas kelulusan bootcamp.|Competency certificate for completing the bootcamp.'],
+ ['Strategi Penggunaan CRM untuk UMKM','Komdigi · Micro Skill','6 Agu 2025|6 Aug 2025','p','Digital Talent Scholarship 2025, 1 jam pelatihan.|Digital Talent Scholarship 2025, 1 hour of training.'],
+ ['Social Media Management untuk Brand Digital','Komdigi · Micro Skill','16 Jul 2025','p','Digital Talent Scholarship 2025, 1 jam pelatihan.|Digital Talent Scholarship 2025, 1 hour of training.'],
+ ['KOL Management untuk Sosial Media Marketing','Kelas.com','2025','p','Instruktur: Dhika Putra Munggaran.|Instructor: Dhika Putra Munggaran.'],
+ ['Mini Course Digital Marketing','Karier.mu','15 Jan 2025','k','Sertifikat kompetensi, durasi belajar 14 jam 7 menit.|Competency certificate, 14 hours 7 minutes of learning.'],
+ ['Skola Talk #80: SocMed Marketing','DigitalSkola','10 Jan 2025','w','Certificate of attendance.|Certificate of attendance.'],
+ ['Promosi Digital untuk UMKM: Selangkah Menuju Viral','majoo · Kelas majoo','11 Okt 2024|11 Oct 2024','w','Peserta webinar.|Webinar participant.'],
+ ['Teknik Copywriting di Sosmed, Simpel dan Ampuh Pikat Pembeli','majoo · Ruang majoo','9 Agu 2024|9 Aug 2024','w','Peserta webinar.|Webinar participant.'],
+ ['Berkarier Menjadi Social Media Specialist','Kelas.work','18 Jul 2024','p','Sertifikat kelulusan, mentor Rendy Lesmana Lubis.|Certificate of completion, mentored by Rendy Lesmana Lubis.'],
+ ['Rahasia Social Media Specialist, Biar Karir Makin Melejit','Ngalup.co · ION Corner','9 Jul 2024','w','Insight On Ngalup (ION).|Insight On Ngalup (ION).'],
+ ['Meta Ads For Career 2024','Eduwork','6 Jun 2024','w','Peserta event, pemateri Rizal Alfath.|Event participant, speaker Rizal Alfath.']];
+const CK={k:['Kompetensi|Competency','--g'],b:['Bootcamp','--b'],p:['Pelatihan|Training','--y'],w:['Webinar & Event','--u']};
+let cFilter='all',cAll=false;
+
+const PL=[['Instagram · Beritrust',80,''],['Instagram · This Cirebon',53,''],['TikTok · This Cirebon',30,''],['Instagram · LSP MSDM',25,''],['Facebook · This Cirebon',23,''],['TikTok · Beritrust',15,''],['Facebook · Beritrust',10,''],['LinkedIn · LSP MSDM',7,''],['TikTok · LSP MSDM',5,'']];
+const PC=['--p','--y','--g','--b','--u','--p','--y','--g','--b'];
+
+let L='id';
+try{L=localStorage.getItem('lang')||'id'}catch(e){}
+const tr=s=>{const p=s.split('|');return L==='en'&&p[1]?p[1]:p[0]};
+
+function render(){
+ const t=T[L];document.documentElement.lang=L;
+ document.querySelectorAll('[data-i]').forEach(e=>{const v=t[e.dataset.i];if(v!==undefined)e.innerHTML=v});
+ $('lang').textContent=L==='id'?'EN':'ID';$('q').placeholder=t.ph;
+ $('tl').innerHTML=TL.map(x=>`<div class="tli box"><time style="background:var(${x[5]})">${L==='id'?x[0]:x[1]}${x[2]?' – '+t.now:''}</time><b>${tr(x[3])}</b><span>${x[4]}</span></div>`).join('');
+ $('track').innerHTML=P.map((p,i)=>`<article class="pc"><div class="cover" style="background:var(${p.c})"><i class="deco" style="background:var(${PC[(i+2)%6]})"></i><span class="chip">${p.chip}</span><div class="met">${tr(p.m)}<small>${tr(p.ms)}</small></div></div><div class="bd"><h3>${tr(p.t)}</h3><p class="org">${tr(p.o)}</p><p class="d">${tr(p.d)}</p><div class="acts"><button class="btn" style="background:var(--y)" data-p="${i}">${t.detail}</button><span class="btn" style="background:var(--g);cursor:default">${p.l.length} ${t.pts}</span></div></div></article>`).join('');
+ $('dots').innerHTML=P.map((_,i)=>`<button aria-label="${i+1}" data-d="${i}"></button>`).join('');
+ const sk=a=>[...a,...a].map((s,i)=>`<div class="sk"${i>=a.length?' aria-hidden="true"':''}>${I[s[0]]}<span>${s[1]}</span></div>`).join('');
+ $('m1').innerHTML=sk(S1);$('m2').innerHTML=sk(S2);
+ renderCerts();
+ const S=L==='id'?[['Total audiens','248K+','9 akun dikelola','ppl','--y'],['Instagram','158K+','3 akun brand','ig','#fff'],['TikTok','50K+','3 akun brand','tt','--g'],['Pengalaman','4+ th','sejak Jul 2022','brief','--b']]:[['Total audience','248K+','9 managed accounts','ppl','--y'],['Instagram','158K+','3 brand accounts','ig','#fff'],['TikTok','50K+','3 brand accounts','tt','--g'],['Experience','4+ yrs','since Jul 2022','brief','--b']];
+ $('sg').innerHTML=S.map(s=>`<div class="st rv in" style="background:${s[4].startsWith('--')?`var(${s[4]})`:s[4]}"><div class="top">${s[0]}${I[s[3]]}</div><b>${s[1]}</b><small>${s[2]}</small></div>`).join('');
+ $('bars').innerHTML=PL.map((p,i)=>`<div class="br"><span>${p[0]}</span><div class="tr"><i data-w="${p[1]/80*100}" style="background:var(${PC[i]})"></i></div><span class="v">${p[1]}K${p[2]}</span></div>`).join('');
+ $('quick').innerHTML=t.q.map(x=>`<button type="button">${x}</button>`).join('');
+ svgFill();typeReset();syncDots();
+ if(barsShown)showBars();
+}
+
+function renderCerts(){
+ const t=T[L];
+ $('cf').innerHTML=[['all',t.all]].concat(Object.keys(CK).map(k=>[k,tr(CK[k][0])])).map(f=>`<button class="btn" data-f="${f[0]}" aria-pressed="${cFilter===f[0]}">${f[1]}</button>`).join('');
+ const list=CE.map((c,i)=>[c,i]).filter(x=>cFilter==='all'||x[0][3]===cFilter);
+ const shown=cAll?list:list.slice(0,6);
+ $('cg').innerHTML=shown.map(([c,i])=>{const k=CK[c[3]];return `<div class="cc"><img class="cimg" src="certs/sertifikat-${String(i+1).padStart(2,'0')}.jpg" alt="${c[0]} — ${c[1]}" loading="lazy" data-c="${i}"><div class="meta"><span style="background:var(${k[1]});${k[1]==='--b'||k[1]==='--u'?'color:#fff':''}">${tr(k[0])}</span><span>${tr(c[2])}</span></div><h3>${c[0]}</h3><p style="font-size:14px;font-weight:600;color:#444">${c[1]}</p><button class="btn" style="background:var(${k[1]});${k[1]==='--b'||k[1]==='--u'?'color:#fff':''}" data-c="${i}">${t.detail}</button></div>`}).join('');
+ const m=$('cmore');m.parentElement.style.display=list.length>6?'':'none';m.textContent=cAll?t.less:`${t.seeAll} (${list.length})`;
+}
+$('cf').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(!b)return;cFilter=b.dataset.f;cAll=false;renderCerts()});
+$('cmore').addEventListener('click',()=>{cAll=!cAll;renderCerts();if(!cAll)$('certificates').scrollIntoView()});
+
+/* typing */
+let ti=0,ci=0,del=false,tmr;
+const typeReset=()=>{clearTimeout(tmr);ti=0;ci=0;del=false;loop()};
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function loop(){const r=T[L].roles,w=r[ti%r.length];if(reduce){$('type').textContent=r[0];return}
+ ci+=del?-1:1;$('type').textContent=w.slice(0,ci);
+ let d=del?40:85;if(!del&&ci===w.length){del=true;d=1600}else if(del&&ci===0){del=false;ti++;d=300}
+ tmr=setTimeout(loop,d)}
+
+/* carousel */
+const tk=$('track');
+const step=()=>{const c=tk.querySelector('.pc');return c?c.offsetWidth+24:300};
+$('prev').addEventListener('click',()=>tk.scrollBy({left:-step(),behavior:'smooth'}));
+$('next').addEventListener('click',()=>tk.scrollBy({left:step(),behavior:'smooth'}));
+function syncDots(){const i=Math.round(tk.scrollLeft/step());document.querySelectorAll('#dots button').forEach((b,j)=>b.setAttribute('aria-current',String(j===i)))}
+tk.addEventListener('scroll',()=>requestAnimationFrame(syncDots));
+$('dots').addEventListener('click',e=>{const d=e.target.dataset.d;if(d!==undefined)tk.scrollTo({left:d*step(),behavior:'smooth'})});
+tk.addEventListener('keydown',e=>{if(e.key==='ArrowRight')$('next').click();if(e.key==='ArrowLeft')$('prev').click()});
+tk.tabIndex=0;
+
+/* modal */
+let lastFocus=null;
+const openModal=(h,s,body)=>{lastFocus=document.activeElement;$('mt').textContent=h;$('ms').textContent=s;$('mc').innerHTML=body;$('modal').classList.add('open');$('mx').focus()};
+const closeModal=()=>{$('modal').classList.remove('open');lastFocus&&lastFocus.focus()};
+$('mx').addEventListener('click',closeModal);
+$('modal').addEventListener('click',e=>{if(e.target.id==='modal')closeModal()});
+tk.addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(!b)return;const p=P[b.dataset.p];openModal(tr(p.t),tr(p.o),'<ul>'+p.l.map(x=>`<li>${tr(x)}</li>`).join('')+'</ul>')});
+$('cg').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;const i=+b.dataset.c,c=CE[i],t=T[L];openModal(c[0],c[1],`<img class="mimg" src="certs/sertifikat-${String(i+1).padStart(2,'0')}.jpg" alt="${c[0]}"><div class="mrow"><b>${t.issuer}</b><span>${c[1]}</span></div><div class="mrow"><b>${t.date}</b><span>${tr(c[2])}</span></div><div class="mrow"><b>${t.type}</b><span>${tr(CK[c[3]][0])}</span></div><div class="mrow"><b>${t.info}</b><span>${tr(c[4])}</span></div>`)});
+
+/* nav */
+$('burger').addEventListener('click',()=>{const o=$('menu').classList.toggle('open');$('burger').setAttribute('aria-expanded',String(o))});
+$('menu').addEventListener('click',e=>{if(e.target.tagName==='A'){$('menu').classList.remove('open');$('burger').setAttribute('aria-expanded','false')}});
+$('lang').addEventListener('click',()=>{L=L==='id'?'en':'id';try{localStorage.setItem('lang',L)}catch(e){};render()});
+
+/* reveal + bars */
+let barsShown=false;
+const showBars=()=>{barsShown=true;document.querySelectorAll('.br i').forEach(i=>{i.style.width=i.dataset.w+'%'})};
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');if(en.target.classList.contains('bars'))showBars();io.unobserve(en.target)}}),{threshold:.15});
+
+/* bot */
+const msgs=$('msgs'),q=$('q'),chat=$('chat'),fab=$('fab');
+const A={id:[
+ [/pengalaman|kerja|karier|job/,'Saat ini Aisy adalah Social Media Manager di LSP MSDM Talenta Gemilang (sejak Mei 2025) dan Web Content Writer di Kompasiana. Sebelumnya: Desainer Grafis, Social Media Manager & Content Writer di Beritrust Media, CMS Editor di Promedia Teknologi Indonesia, dan magang jurnalis di Kuningan Mass.'],
+ [/keahlian|skill|bisa|kemampuan/,'Keahlian utama: social media marketing, strategi & kalender konten, jurnalistik, desain grafis & brand identity, videografi/editing, SEO on-page, keyword research, Meta Ads, dan KOL management.'],
+ [/pendidikan|kuliah|kampus/,'Aisy menempuh Bisnis Digital di Politeknik Siber Cerdika Internasional.'],
+ [/kontak|hubungi|wa|whatsapp|email/,'WhatsApp: 0857-2239-2425\nEmail: aisyimel@gmail.com\nLinkedIn: lihat bagian Kontak.'],
+ [/sertifikat/,'Aisy punya 14 sertifikat, antara lain: Certificate of Competency Konten Kreator (Asosiasi Content Creator Indonesia, 2026), B2B Social Media Specialist (Eduwork, 2026), Bootcamp Digital Marketing (Special Skill), 3 pelatihan Komdigi Digital Talent Scholarship 2025, KOL Management (Kelas.com), dan Meta Ads For Career 2024. Lihat semuanya di bagian Sertifikat.'],
+ [/pencapaian|pengikut|follower|hasil/,'Beritrust Media: 80K Instagram, 15K TikTok, 10K Facebook.\nThis Cirebon: 53K Instagram, 30K TikTok, 23K Facebook.\nLSP MSDM Talenta Gemilang: 25K Instagram, 7K LinkedIn, 5K TikTok — tumbuh organik.'],
+ [/desain|grafis/,'Sebagai Desainer Grafis, Aisy membangun identitas visual LSP MSDM Talenta Gemilang dari nol, plus flyer, aset landing page, company profile, dan deck B2B.'],
+ [/halo|hai|hi\b|pagi|siang|malam/,'Halo! Silakan tanya soal pengalaman, keahlian, sertifikat, atau kontak.']],
+en:[
+ [/experience|work|career|job/,'Aisy is currently Social Media Manager at LSP MSDM Talenta Gemilang (since May 2025) and a Web Content Writer at Kompasiana. Before that: Graphic Designer, Social Media Manager & Content Writer at Beritrust Media, CMS Editor at Promedia Teknologi Indonesia, and a journalist intern at Kuningan Mass.'],
+ [/skill|can|abilit/,'Key skills: social media marketing, content strategy & calendars, journalism, graphic design & brand identity, videography/editing, on-page SEO, keyword research, Meta Ads and KOL management.'],
+ [/education|study|college|university/,'Aisy studies Digital Business at Politeknik Siber Cerdika Internasional.'],
+ [/contact|reach|whatsapp|email/,'WhatsApp: +62 857-2239-2425\nEmail: aisyimel@gmail.com\nLinkedIn: see the Contact section.'],
+ [/certif/,'Aisy holds 14 certificates, including a Content Creator Certificate of Competency (Asosiasi Content Creator Indonesia, 2026), B2B Social Media Specialist (Eduwork, 2026), a Digital Marketing Bootcamp (Special Skill), 3 Komdigi Digital Talent Scholarship 2025 trainings, KOL Management (Kelas.com) and Meta Ads For Career 2024. See them all in the Certificates section.'],
+ [/achiev|follower|result/,'Beritrust Media: 80K Instagram, 15K TikTok, 10K Facebook.\nThis Cirebon: 53K Instagram, 30K TikTok, 23K Facebook.\nLSP MSDM Talenta Gemilang: 25K Instagram, 7K LinkedIn, 5K TikTok — grown organically.'],
+ [/design|graphic/,'As Graphic Designer, Aisy built LSP MSDM Talenta Gemilang’s visual identity from scratch, plus flyers, landing page assets, a company profile and B2B decks.'],
+ [/hello|hi\b|hey/,'Hi! Ask me about experience, skills, certificates or contact.']]};
+const add=(t,w)=>{const d=document.createElement('div');d.className='m '+w;d.textContent=t;msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight};
+const ask=t=>{if(!t.trim())return;add(t,'me');const s=t.toLowerCase();const h=A[L].find(a=>a[0].test(s));setTimeout(()=>add(h?h[1]:T[L].miss,'bot'),350)};
+const toggle=o=>{chat.classList.toggle('open',o);fab.setAttribute('aria-expanded',String(o));if(o){if(!msgs.children.length)add(T[L].hello,'bot');q.focus()}};
+fab.addEventListener('click',()=>toggle(!chat.classList.contains('open')));
+$('cx').addEventListener('click',()=>{toggle(false);fab.focus()});
+$('quick').addEventListener('click',e=>{if(e.target.tagName==='BUTTON')ask(e.target.textContent)});
+$('f').addEventListener('submit',e=>{e.preventDefault();ask(q.value);q.value=''});
+document.addEventListener('keydown',e=>{if(e.key!=='Escape')return;if($('modal').classList.contains('open'))closeModal();else if(chat.classList.contains('open')){toggle(false);fab.focus()}});
+
+render();
+document.querySelectorAll('.rv:not(.in)').forEach(el=>io.observe(el));
+}
+</script>
+</body>
+</html>
